@@ -39,6 +39,24 @@ testem.log
 /typings
 __screenshots__/
 
+# .gitignore
+# Adicione estas linhas ao final do arquivo
+/src/environments/
+
 # System files
 .DS_Store
 Thumbs.db
+
+
+# .NET / C#
+[Bb]in/
+[Oo]bj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Node / Angular
+node_modules/
+dist/
+.angular/

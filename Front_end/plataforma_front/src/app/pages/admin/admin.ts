@@ -9,7 +9,7 @@ import { DatePipe } from '@angular/common';
   templateUrl: './admin.html',
   styleUrl: './admin.css',
 })
-export class Admin {
+export class AdminComponent { // <--- Alterado de 'Admin' para 'AdminComponent'
   abaAtiva: string = 'dashboard'; 
   modalAberto: boolean = false;
   menuUsuarioAberto: boolean = false;
@@ -59,7 +59,6 @@ export class Admin {
     console.log(`Lote atualizado para: ${novoLote}`);
   }
 
-  // ======= FUNÇÃO ADICIONADA PARA CORRIGIR O ERRO TS2551 =======
   atualizarPrecoLote(index: number, novoPreco: string) {
     this.listaDeEventos[index].preco = novoPreco;
     console.log(`Preço atualizado para: R$ ${novoPreco}`);

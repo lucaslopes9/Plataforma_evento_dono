@@ -1,15 +1,24 @@
 import { Routes } from '@angular/router';
-import { Login } from './pages/login/login';
 
+// 1. Ajustado para o padrão 'LoginComponent' (assumindo que você também padronizou os outros)
+import { LoginComponent } from './pages/login/login'; 
 
-import {Register} from './pages/register/register';
+// 2. CORRIGIDO: O caminho agora aponta para o arquivo .component e a classe é RegisterComponent
+import { RegisterComponent } from './pages/register/register.component';
 
-import { Admin } from './pages/admin/admin';
+// 3. Ajustado para o padrão 'AdminComponent'
+import { AdminComponent } from './pages/admin/admin';
 
 export const routes: Routes = [
-  { path: 'login', component: Login },
-  {path: 'admin', component: Admin},
+  // Mapeia a rota 'login' para o componente LoginComponent
+  { path: 'login', component: LoginComponent },
+  
+  // Mapeia a rota 'admin' para o componente AdminComponent
+  { path: 'admin', component: AdminComponent },
 
-  {path: 'register', component: Register},
+  // Mapeia a rota 'register' para o componente RegisterComponent (que acabamos de configurar)
+  { path: 'register', component: RegisterComponent },
+
+  // Rota padrão: se ninguém digitar nada, redireciona para '/login'
   { path: '', redirectTo: '/login', pathMatch: 'full' }
 ];
