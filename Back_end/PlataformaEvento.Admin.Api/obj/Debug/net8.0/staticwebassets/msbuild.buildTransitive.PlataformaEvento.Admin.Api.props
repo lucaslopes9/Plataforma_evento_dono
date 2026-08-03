@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/PlataformaEvento.Admin.Api.props" />
+</Project>
